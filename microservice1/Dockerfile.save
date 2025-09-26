@@ -1,0 +1,7 @@
+cd ~/microservice1
+docker build -t <your_dockerhub_username>/microservice1:latest .
+
+cd ~/microservice2
+docker build -t <your_dockerhub_username>/microservice2:latest .
+
+
